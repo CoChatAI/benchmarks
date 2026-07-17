@@ -13,20 +13,20 @@ any judge you like and tell us what you find.
 
 ## Our results
 
-| Provider                                      | Models | Score     | Coverage |
-|------------------------------------------------|---|-----------|---|
-| **CoChat Deep Search(Opus 4.8 base)** | | **71.1%** | 100/100 tasks |
-| Perplexity Deep Research (Opus 4.6)† | Perplexity production Deep Research; Claude Opus 4.6 base | 70.5%     | 100/100 tasks |
+| Provider                                      | Models                                                                        | Score     | Coverage |
+|------------------------------------------------|-------------------------------------------------------------------------------|-----------|---|
+| **CoChat Deep Search(Opus 4.8 base)** | Opus 4.8 base + GPT 5.5, Gemini 3.5 Flash Research Agent                    | **71.1%** | 100/100 tasks |
+| Perplexity Deep Research (Opus 4.6)† | Perplexity production Deep Research; Claude Opus 4.6 base                     | 70.5%     | 100/100 tasks |
 | OpenRouter Fusion Opus (Opus 4.8) | OpenRouter fusion Opus 4.8 + GPT-5.5 + Gemini 3.1 Pro synthesized by Opus 4.8 | 68.3%     |  |
-| Perplexity Deep Research (Opus 4.5)† | Perplexity production Deep Research; Claude Opus 4.5 base | 67.2%     | 100/100 tasks |
-| Claude Fable 5‡ | Claude Fable 5 | 65.30%    | 93/100 tasks |
-| OpenRouter Fusion (Gemini 3 Flash) | Gemini 3 Flash + Kimi K2.6 + DeepSeek V4 Pro synthesized by Opus 4.8 | 64.70%    |  |
-| DeepSeek V4 Pro | DeepSeek V4 Pro | 60.30%    |  |
-| GPT-5.5 | GPT-5.5 | 60.00%    |  |
-| Claude Opus 4.8 | Claude Opus 4.8 | 58.80%    |  |
-| Kimi K2.6 | Kimi K2.6 | 53.70%    |  |
-| Gemini 3.1 Pro | Gemini 3.1 Pro | 45.40%    |  |
-| Gemini 3 Flash | Gemini 3 Flash | 43.10%    |  |
+| Perplexity Deep Research (Opus 4.5)† | Perplexity production Deep Research; Claude Opus 4.5 base                     | 67.2%     | 100/100 tasks |
+| Claude Fable 5‡ | Claude Fable 5                                                                | 65.30%    | 93/100 tasks |
+| OpenRouter Fusion (Gemini 3 Flash) | Gemini 3 Flash + Kimi K2.6 + DeepSeek V4 Pro synthesized by Opus 4.8          | 64.70%    |  |
+| DeepSeek V4 Pro | DeepSeek V4 Pro                                                               | 60.30%    |  |
+| GPT-5.5 | GPT-5.5                                                                       | 60.00%    |  |
+| Claude Opus 4.8 | Claude Opus 4.8                                                               | 58.80%    |  |
+| Kimi K2.6 | Kimi K2.6                                                                     | 53.70%    |  |
+| Gemini 3.1 Pro | Gemini 3.1 Pro                                                                | 45.40%    |  |
+| Gemini 3 Flash | Gemini 3 Flash                                                                | 43.10%    |  |
 
 Notes:
 
