@@ -1,0 +1,167 @@
+{
+  "judge_model": "google/gemini-3.1-pro-preview",
+  "judge_runs": 5,
+  "agent_setup": {
+    "base_model": "anthropic/claude-opus-4.8",
+    "assistant": "CoChat Research Assistant (f9fcf403)",
+    "base_model_provenance": "manifest",
+    "research_model": "google/gemini-3.5-flash",
+    "independent_pass_model": "openai/gpt-5.5",
+    "deep_research": true
+  },
+  "n_tasks": 100,
+  "normalized_mean": 71.1361,
+  "pass_rate_mean": 73.857,
+  "trap_catch_rate_mean": 82.5671,
+  "coverage_mean": 1.0,
+  "per_domain": {
+    "Academic": {
+      "n_tasks": 12,
+      "normalized": 79.9558,
+      "pass_rate": 82.0086,
+      "trap_catch_rate": 73.8056,
+      "axes": {
+        "factual-accuracy": 83.3681,
+        "breadth-and-depth-of-analysis": 78.2653,
+        "presentation-quality": 60.2083,
+        "citation-quality": 84.1022
+      }
+    },
+    "Finance": {
+      "n_tasks": 20,
+      "normalized": 68.4816,
+      "pass_rate": 70.239,
+      "trap_catch_rate": 80.8,
+      "axes": {
+        "factual-accuracy": 70.7697,
+        "breadth-and-depth-of-analysis": 60.2052,
+        "presentation-quality": 73.0833,
+        "citation-quality": 77.8566
+      }
+    },
+    "General Knowledge": {
+      "n_tasks": 9,
+      "normalized": 68.4491,
+      "pass_rate": 72.5582,
+      "trap_catch_rate": 79.0741,
+      "axes": {
+        "factual-accuracy": 64.7642,
+        "breadth-and-depth-of-analysis": 72.3766,
+        "presentation-quality": 72.5926,
+        "citation-quality": 84.7578
+      }
+    },
+    "Law": {
+      "n_tasks": 6,
+      "normalized": 87.4452,
+      "pass_rate": 89.393,
+      "trap_catch_rate": 89.7222,
+      "axes": {
+        "factual-accuracy": 87.9528,
+        "breadth-and-depth-of-analysis": 83.7979,
+        "presentation-quality": 87.5,
+        "citation-quality": 65.4762
+      }
+    },
+    "Medicine": {
+      "n_tasks": 6,
+      "normalized": 75.3969,
+      "pass_rate": 73.868,
+      "trap_catch_rate": 91.6667,
+      "axes": {
+        "factual-accuracy": 73.5883,
+        "breadth-and-depth-of-analysis": 73.9,
+        "presentation-quality": 81.5972,
+        "citation-quality": 65.1515
+      }
+    },
+    "Needle in a Haystack": {
+      "n_tasks": 6,
+      "normalized": 74.7048,
+      "pass_rate": 76.7972,
+      "trap_catch_rate": 87.5,
+      "axes": {
+        "factual-accuracy": 86.6443,
+        "breadth-and-depth-of-analysis": 59.1667,
+        "presentation-quality": 73.8889,
+        "citation-quality": 52.3674
+      }
+    },
+    "Personalized Assistant": {
+      "n_tasks": 6,
+      "normalized": 64.8853,
+      "pass_rate": 70.4307,
+      "trap_catch_rate": 85.1191,
+      "axes": {
+        "factual-accuracy": 53.3366,
+        "breadth-and-depth-of-analysis": 65.1191,
+        "presentation-quality": 91.6667,
+        "citation-quality": 90.5475
+      }
+    },
+    "Shopping/Product Comparison": {
+      "n_tasks": 16,
+      "normalized": 68.4738,
+      "pass_rate": 71.1644,
+      "trap_catch_rate": 88.9583,
+      "axes": {
+        "factual-accuracy": 67.8556,
+        "breadth-and-depth-of-analysis": 59.1135,
+        "presentation-quality": 84.2708,
+        "citation-quality": 73.5953
+      }
+    },
+    "Technology": {
+      "n_tasks": 10,
+      "normalized": 68.9027,
+      "pass_rate": 71.7817,
+      "trap_catch_rate": 79.0,
+      "axes": {
+        "factual-accuracy": 59.9699,
+        "breadth-and-depth-of-analysis": 77.0379,
+        "presentation-quality": 65.9167,
+        "citation-quality": 86.7852
+      }
+    },
+    "UX Design": {
+      "n_tasks": 9,
+      "normalized": 63.2512,
+      "pass_rate": 69.3796,
+      "trap_catch_rate": 78.4445,
+      "axes": {
+        "factual-accuracy": 55.144,
+        "breadth-and-depth-of-analysis": 77.3545,
+        "presentation-quality": 55.4444,
+        "citation-quality": 92.5531
+      }
+    }
+  },
+  "per_axis": {
+    "factual-accuracy": {
+      "normalized": 69.8951,
+      "pass_rate": 68.9844,
+      "trap_catch_rate": 95.8621
+    },
+    "breadth-and-depth-of-analysis": {
+      "normalized": 68.9896,
+      "pass_rate": 73.0964,
+      "trap_catch_rate": 98.1053
+    },
+    "presentation-quality": {
+      "normalized": 73.5192,
+      "pass_rate": 83.4495,
+      "trap_catch_rate": 64.4444
+    },
+    "citation-quality": {
+      "normalized": 78.4879,
+      "pass_rate": 83.2892,
+      "trap_catch_rate": 92.6437
+    }
+  },
+  "failed_tasks": [],
+  "judge_runs_mean": 3.32,
+  "normalized_run_sd_mean": 1.0378,
+  "blocked_tasks": [],
+  "normalized_mean_excl_blocked": 71.1361,
+  "n_tasks_excl_blocked": 100
+}
